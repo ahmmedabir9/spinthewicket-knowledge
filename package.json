@@ -2,12 +2,13 @@
   "name": "spinthewicket-knowledge",
   "version": "1.0.0",
   "private": true,
-  "description": "Player-facing knowledge base for Spin The Wicket, used by the Discord help agent.",
+  "description": "Player-facing knowledge base for Spin The Wicket, used by The Skipper, the Discord AI community manager.",
   "scripts": {
     "sync": "node scripts/sync-guides.js",
     "index": "node scripts/build-index.js",
     "validate": "node scripts/validate.js",
-    "check": "node scripts/validate.js && node scripts/build-index.js --check"
+    "validate:community": "node scripts/validate-community.js",
+    "check": "node scripts/validate.js && node scripts/validate-community.js && node scripts/build-index.js --check"
   },
   "engines": {
     "node": ">=18"

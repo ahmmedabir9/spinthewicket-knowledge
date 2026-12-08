@@ -1,6 +1,6 @@
 # Spin The Wicket Knowledge Base
 
-The player-facing knowledge base for **Spin The Wicket (STW)**, a multiplayer cricket management game. It explains every part of the game in organised markdown files. The Discord help agent reads these files to answer player questions, and the same files are useful as a reference for the team.
+The player-facing knowledge base for **Spin The Wicket (STW)**, a multiplayer cricket management game. It explains every part of the game in organised markdown files. The Skipper, the game's AI community manager on Discord, reads these files to answer player questions, and the same files are useful as a reference for the team.
 
 ## How it fits together
 
@@ -9,7 +9,7 @@ In-app help guides (informationModules.ts)  --sync-->  knowledge/en + knowledge/
 Hand-written topic pages                     ------->  knowledge/en
                                                          |
                                                          v
-                                              Hermes agent in Discord help channel
+                                              The Skipper (Hermes agent) on Discord
                                               (uses agent/system-prompt.md)
 ```
 
@@ -33,8 +33,9 @@ knowledge/
     07-screens/             screenshot walk-throughs with written descriptions of each screen
   bn/                       Bangla versions (same paths as en/)
 agent/
-  system-prompt.md          instructions for the Discord help agent
+  system-prompt.md          instructions for The Skipper (Discord AI community manager)
   eval-questions.md         questions to test the agent after changes
+community/                  announcements and campaigns; only approved/ is published (see community/README.md)
 screenshots/                app screenshots, compressed WebP (see screenshots/README.md)
 scripts/                    sync, index and validation tools
 docs/open-questions.md      things to verify with the game team (not read by the agent)
@@ -65,6 +66,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 | An in-app guide changed | Run `npm run sync -- path/to/informationModules.ts`, then `npm run index` |
 | A hand-written page changed | Edit the file, update `last_updated`, run `npm run index` |
 | New page | Copy the front matter from another file, add the page, run `npm run index` |
+| New announcement or campaign | Follow [community/README.md](community/README.md) |
 | Check everything | `npm run check` |
 | Game update | Add a line to [CHANGELOG.md](CHANGELOG.md) |
 

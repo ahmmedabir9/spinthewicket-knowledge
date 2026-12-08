@@ -4,6 +4,8 @@ Record every change to the knowledge base here, newest first. When the game itse
 
 ## Unreleased
 
+- Rebranded the Discord agent as The Skipper, the official AI community manager. It stays openly AI, answers only from the knowledge base, and posts only human-approved announcements.
+- Added `community/`: operations policy, draft/approved/retired approval states, announcement and campaign brief templates, and `scripts/validate-community.js` (part of `npm run check`). Campaigns may run in approved partner Discord communities; each channel needs a `placement_authorization` entry (STW-owned or partner-admin approved).
 - Added a best-team FAQ answer and English/Bangla search aliases for common Playing XI questions.
 - Added FAQ entries for The Global Cup, increasing player OVR, and whether OVR changes automatically at season end.
 - Added 80 app screenshots (compressed WebP, names blurred; account, settings and chat screens left out) and six screen pages in `07-screens/` with a written description of every image.
