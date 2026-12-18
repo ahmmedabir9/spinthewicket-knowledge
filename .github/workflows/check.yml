@@ -15,5 +15,7 @@ jobs:
           node-version: 20
       - name: Validate files and links
         run: node scripts/validate.js
+      - name: Validate community content
+        run: node scripts/validate-community.js
       - name: Check the index is up to date
         run: node scripts/build-index.js --check
