@@ -1,11 +1,11 @@
 ---
 title: "Frequently asked questions"
-summary: "Quick answers to common player questions on teams, the Signing Market, matches, training, fielding, pitches and seasons, each linking to the detailed guide."
-keywords: ["faq", "questions", "help", "how do i", "why", "can i", "what happens", "common questions", "troubleshooting", "best team", "best xi", "strongest xi", "team build", "বেস্ট টিম", "সেরা একাদশ", "সেরা দল"]
+summary: "Quick answers to common player questions on teams, the Signing Market, matches, scoring runs, training, fielding, pitches and seasons, each linking to the detailed guide."
+keywords: ["faq", "questions", "help", "how do i", "why", "can i", "what happens", "common questions", "troubleshooting", "best team", "best xi", "strongest xi", "team build", "score more runs", "make more runs", "batting tips", "বেস্ট টিম", "সেরা একাদশ", "সেরা দল"]
 language: en
 audience: players
 source: hand-written
-last_updated: 2026-11-06
+last_updated: 2026-12-18
 ---
 
 # Frequently asked questions
@@ -75,6 +75,9 @@ The batting team's manager spins. Tap Spin, or press the spacebar on desktop. Fa
 
 **What are Conservative, Standard and Attacking (or Defensive, Balanced, Aggressive)?**
 Play styles. Conservative keeps wickets but scores slowly. Standard is balanced. Attacking/Aggressive gives more boundaries and more wickets. Use Attacking when chasing a big total and Conservative when protecting a small lead.
+
+**How do I score more runs?**
+Use your strongest valid XI, keep batters in their preferred batting zones, and complete Match Preparation for the Focus Boost. During the match, watch the Probability Meter: start with Standard, then use Aggressive when you need quicker runs or the matchup looks favorable, knowing that it also raises your wicket risk. Batting-friendly pitches also favor higher scores. See [Playing XI](../01-team/playing-xi.md), [League Match](../03-matches/league-match.md) and [Match Preparation](../03-matches/match-preparation.md).
 
 **What happens if I go offline in a match?**
 A bot takes over your team and plays at a balanced level. See [League Match](../03-matches/league-match.md).
