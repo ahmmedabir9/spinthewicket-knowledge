@@ -1,7 +1,7 @@
 ---
 title: "Frequently asked questions"
-summary: "Short answers to common player questions: account and sign-in, where to play, joining a league, game modes, the Playing XI, the market, trading and selling, quota release, matches, Auto Play, deadlines, rewards, training, seasons, sharing and support. Each answer links to the full guide."
-keywords: ["faq", "questions", "help", "how do i", "why", "can i", "what happens", "common questions", "troubleshooting", "username", "sign in", "switch account", "delete account", "install", "join league", "first league", "choose for me", "game modes", "global cup", "challenge", "trade centre", "sell", "quota release", "training", "auto play", "take control", "deadline", "daily reset", "rewards", "golden league pass", "share", "support", "spin", "spin button", "fast play", "change opponent", "retention", "best team", "best xi", "strongest xi", "team build", "বেস্ট টিম", "সেরা একাদশ", "সেরা দল"]
+summary: "Short answers to common player questions: account and sign-in, where to play, joining a league, game modes, the Playing XI, the market, trading and selling, quota release, matches, scoring runs, Auto Play, deadlines, rewards, training, seasons, sharing and support. Each answer links to the full guide."
+keywords: ["faq", "questions", "help", "how do i", "why", "can i", "what happens", "common questions", "troubleshooting", "username", "sign in", "switch account", "delete account", "install", "join league", "first league", "choose for me", "game modes", "global cup", "challenge", "trade centre", "sell", "quota release", "training", "auto play", "take control", "deadline", "daily reset", "rewards", "golden league pass", "share", "support", "spin", "spin button", "fast play", "change opponent", "retention", "best team", "best xi", "strongest xi", "team build", "score more runs", "make more runs", "batting tips", "বেস্ট টিম", "সেরা একাদশ", "সেরা দল"]
 language: en
 audience: players
 source: hand-written
@@ -189,6 +189,9 @@ The play style the batting side picks before each ball (DEF, BAL and AGG on a ph
 
 **Then what are Conservative, Standard and Attacking?**
 Your **Batting approach**: how your batters play when you are not choosing each ball, on Auto Play or in a simulated match. Set it on the Playing XI page, or for one match on the **Batting approach** step when you get ready. See [Playing XI](../01-team/playing-xi.md).
+
+**How do I score more runs?**
+Use your strongest valid XI, keep batters in their preferred batting zones, and complete **Match Preparation** for the Focus Boost. During the match, watch the **Probability Meter**: start with Balanced, then use Aggressive when you need quicker runs or the matchup looks favourable, knowing that it also raises your wicket risk. Batting-friendly pitches also favour higher scores. See [Playing XI](../01-team/playing-xi.md), [League Match](../03-matches/league-match.md) and [Match Preparation](../03-matches/match-preparation.md).
 
 **What happens if I go offline in a match?**
 In a live league match, the other manager sees a 10-second countdown; if you aren't back by then, Auto Play takes your side and the game plays it for you, using your batting approach. When you return, tap **Take control** to play again. See [Deadlines and Auto Play](../03-matches/deadlines-and-auto-play.md).

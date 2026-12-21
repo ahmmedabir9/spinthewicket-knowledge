@@ -18,6 +18,7 @@ Record every change to the knowledge base here, newest first. When the game itse
 
 ### Earlier
 
+- Added a scoring-runs FAQ answer and search aliases from the weekly public-help audit.
 - Rebranded the Discord agent as The Skipper, the official AI community manager. It stays openly AI, answers only from the knowledge base, and posts only human-approved announcements.
 - Added `community/`: operations policy, draft/approved/retired approval states, announcement and campaign brief templates, and `scripts/validate-community.js` (part of `npm run check`). Campaigns may run in approved partner Discord communities; each channel needs a `placement_authorization` entry (STW-owned or partner-admin approved).
 - Added a best-team FAQ answer and English/Bangla search aliases for common Playing XI questions.
