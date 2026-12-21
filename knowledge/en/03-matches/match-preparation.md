@@ -1,12 +1,12 @@
 ---
 title: "Match Preparation and Focus Boost"
 summary: "Six preparation tasks before a league match, each worth +0.25 Focus Boost (max +1.5) applied to every player for that match, plus the focus level names."
-keywords: ["match preparation", "focus boost", "prepare", "tasks", "focus level", "scout opponent", "train 4 players"]
+keywords: ["match preparation", "focus boost", "prepare", "tasks", "focus level", "scout opponent", "train 4 players", "tactical playing xi"]
 language: en
 audience: players
 source: in-app-guide
 source_key: match-preparation
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 <!-- This file is generated from the in-app help guide by scripts/sync-guides.js. Do not edit it by hand: change the guide in the app, then re-run the script. -->
 
@@ -21,11 +21,12 @@ Before every league match you can complete a few quick tasks. Each task you fini
 - There are **6 tasks** in total — finishing all of them gives the maximum **+1.5** boost.
 - The boost applies only to **this specific league match** — you prepare fresh for each fixture.
 - Quick matches and friendlies do not have preparation.
+- **Innings Battle has no Focus Boost.** If a match is played as an Innings Battle (you bat first while your opponent is away), neither team gets a Focus Boost — both play on base, training and pitch levels, however much either side prepared.
 
 ## The 6 Tasks
 
 ### 1. Train 4 Players · +0.25
-Complete **4 training sessions** on any of your squad players. Once you've trained four, this task is done for your next league match.
+Claim training on **4 different players** in your squad. Once four have trained, this task is done for your next league match.
 
 ### 2. Review Fielding · +0.25
 Open your **Fielding** page and review your fielding setup. Just visiting and checking your presets completes it.
@@ -33,8 +34,8 @@ Open your **Fielding** page and review your fielding setup. Just visiting and ch
 ### 3. Scout Opponent · +0.25
 Open the **match page** and take a look at your opponent's team. Knowing who you're up against earns the boost.
 
-### 4. Balanced Playing XI · +0.25
-Build a fully balanced **Playing XI**. On the Playing XI page you'll see **12 tactical criteria** — satisfy all of them and this task is complete.
+### 4. Tactical Playing XI · +0.25
+Build a fully balanced **Playing XI**. On the Playing XI page, **Team balance** shows **10 boxes** — tick all of them and this task is complete.
 
 ### 5. Play 2 Quick Matches · +0.25
 Warm up by finishing **2 quick matches** before the fixture.

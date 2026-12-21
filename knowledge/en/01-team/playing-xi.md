@@ -1,12 +1,12 @@
 ---
 title: "Playing XI"
-summary: "Building and managing your Playing XI: Auto Build, Reserve, Tactical Balance (12 criteria), batting order zones, bowling order, formation, batting strategy, autoplay, captain, Super Over squad and team rules."
-keywords: ["playing xi", "auto build", "reserve", "tactical balance", "batting order", "bowling order", "formation", "captain", "super over", "conservative", "standard", "attacking", "out of position"]
+summary: "Building and managing your Playing XI: Auto Build, Reserve, Team balance (10 boxes), batting order zones, bowling order, formation, batting approach, captain, Super Over squad and team rules."
+keywords: ["playing xi", "auto build", "reserve", "team balance", "batting order", "bowling order", "formation", "captain", "super over", "conservative", "standard", "attacking", "approach", "out of position", "five bowlers"]
 language: en
 audience: players
 source: in-app-guide
 source_key: playing-xi
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 <!-- This file is generated from the in-app help guide by scripts/sync-guides.js. Do not edit it by hand: change the guide in the app, then re-run the script. -->
 
@@ -27,23 +27,21 @@ At the top of the page you can see the current **Batting**, **Bowling**, and **F
 
 The **Prepare** section shows your team's readiness status for the upcoming match, including any outstanding tasks you need to complete before the game starts.
 
-## Tactical Balance XI
+## Team Balance
 
-This section evaluates your XI against **12 criteria** to help you build a well-rounded, tactically sound team. Tap the meter to open a modal showing all twelve criteria and how your current XI scores against each one.
+The **Team balance** card checks your XI against **10 boxes**. Tap it to see all ten. A box turns **colourful with a tick** when your XI has it, and stays **grey** until you fix it — a grey box tells you what it still needs, like *Need 1 more*.
 
-Example criteria include:
+The boxes:
 
-- At least **one leg spinner** who ranks within the top 6 players by bowling level
-- At least **one left-arm pace** bowler
-- At least **one right-arm pace** bowler
-- At least **one off-spinner**
-- At least **one genuine all-rounder**
-- No more than **two wicket-keepers** in the XI
-- At least **one left-handed** batsman
-- At least **one right-handed** batsman
-- No player placed **outside their designated position**
+- **Top order**, **Middle order**, **Lower order** — 3 or more batters for each part of the batting
+- **Batting spots** — every batter bats in their own spot
+- **Left-hand batter** and **Right-hand batter** — at least one of each
+- **Fast bowler** — one with bowling level 20+, left arm or right arm
+- **Spinner** — one with bowling level 20+, leg spin or off spin
+- **All-rounder** — one player whose batting and bowling are within 10 of each other
+- **Wicket keeper** — 1 to 3; extra keepers can bat alongside your main keeper
 
-Meeting all twelve criteria gives you a fully balanced Playing XI ready for any match situation.
+Tick all ten boxes and your Playing XI is fully balanced for any match.
 
 ## The Two Tabs
 
@@ -79,15 +77,17 @@ Shows your current squad formation — for example **5 · 2 · 4** means 5 batsm
 
 ### Batting Strategy
 
-Choose how your team approaches batting during a match:
+Your **Approach** is how your batters play when you are not choosing each ball — on Auto Play or in a simulated match:
 
-- **Conservative** — Prioritises staying at the crease. Very low risk of wickets but never plays aggressively.
-- **Standard** — A balanced, defensive game. A safe and consistent choice for most situations.
-- **Attacking** — Balances defensive and aggressive shot selection. Higher chance of big runs but also a greater risk of losing wickets.
+- **Conservative** — Plays it safe and digs in when wickets fall. Only cuts loose at the death.
+- **Standard** — Steadies after a wicket, chases the required rate, attacks at the death.
+- **Attacking** — Goes for the rope whenever the risk allows. Most runs, most wickets lost.
 
-### Autoplay
+You can change it for one match on the **Batting approach** step when you get ready.
 
-The **Autoplay** toggle lets you set your team to play automatically, with the system controlling your innings decisions. Turn it off to play manually and make your own choices ball by ball.
+### Auto Play
+
+Auto Play is switched on for a match, not here: use the **Auto play** switch on the last Ready step, or the **Auto Play** button in the live controls. See the League Match guide.
 
 ### Captain
 
@@ -108,7 +108,7 @@ The **Super Over** button manages your squad for tie-breaker super overs.
 
 - Exactly **11 players** in the XI.
 - At least **1 wicket-keeper**.
-- At least **5 players** with a bowling rating above 0.
+- At least **5 players** with a bowling level of **20 or more**.
 - The captain must be one of the 11 players.
 - Your league may require a minimum number of **home country players** in the XI.
 - Your league may limit how many **legend players** can appear in the XI at once.
@@ -116,7 +116,7 @@ The **Super Over** button manages your squad for tie-breaker super overs.
 ## Tips
 
 1. Use **Auto Build** after signing new players to keep the XI optimal, then fine-tune manually.
-2. Check the **Tactical Balance** meter before every match and fix any failing criteria.
+2. Check the **Team balance** card before every match and fill any grey boxes.
 3. Put your strongest batsmen at positions **1–4** and hard-hitters at **7–9**.
 4. Keep your **best bowlers** for the powerplay (overs 1–2) and death overs (9–10).
 5. Check the **Bowling tab** before every match — an incomplete bowling order means your team cannot bowl properly.

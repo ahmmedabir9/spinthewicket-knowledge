@@ -9,6 +9,11 @@
  * scripts/guide-meta.json. This script turns each module into a markdown file with
  * front matter in knowledge/en/ and knowledge/bn/. Files whose body did not change
  * are left alone, so `last_updated` only moves when the guide really changed.
+ *
+ * The guides import numbers from other app files, so a .ts source is bundled
+ * with the esbuild that the web app already has installed (its node_modules);
+ * this repo needs no install of its own. A .cjs/.js file that exports
+ * INFORMATION_MODULE_CONTENT, or a .json file of it, is read as it is.
  */
 const fs = require("fs");
 const path = require("path");
@@ -24,12 +29,51 @@ const today = dateIdx >= 0 ? rest[dateIdx + 1] : new Date().toISOString().slice(
 const root = path.resolve(__dirname, "..");
 const meta = JSON.parse(fs.readFileSync(path.join(__dirname, "guide-meta.json"), "utf8"));
 
-// Turn the TypeScript module into plain JS we can evaluate.
-let code = fs.readFileSync(path.resolve(srcArg), "utf8");
-code = code
-  .replace(/export type InfoLanguage[^;]*;/, "")
-  .replace(/export const INFORMATION_MODULE_CONTENT\s*:[^=]*=/, "const INFORMATION_MODULE_CONTENT =");
-const modules = new Function(`${code}; return INFORMATION_MODULE_CONTENT;`)();
+/** The nearest folder at or above `dir` that holds a package.json. */
+function projectRoot(dir) {
+  for (let d = dir; ; d = path.dirname(d)) {
+    if (fs.existsSync(path.join(d, "package.json"))) return d;
+    if (path.dirname(d) === d) return null;
+  }
+}
+
+/** Read INFORMATION_MODULE_CONTENT from the app source (see the header). */
+function loadModules(file) {
+  if (file.endsWith(".json")) return JSON.parse(fs.readFileSync(file, "utf8"));
+  if (file.endsWith(".cjs") || file.endsWith(".js")) return require(file).INFORMATION_MODULE_CONTENT;
+
+  const appRoot = projectRoot(path.dirname(file));
+  let esbuild;
+  try {
+    esbuild = require(require.resolve("esbuild", { paths: [appRoot || path.dirname(file)] }));
+  } catch {
+    console.error(
+      "Could not find esbuild next to " + file + ".\n" +
+        "Run `npm install` in the web app first, or pass a .cjs/.json export of INFORMATION_MODULE_CONTENT.",
+    );
+    process.exit(1);
+  }
+  // The app imports with "@/..." for its src folder.
+  const result = esbuild.buildSync({
+    entryPoints: [file],
+    bundle: true,
+    write: false,
+    format: "cjs",
+    platform: "node",
+    logLevel: "silent",
+    alias: appRoot ? { "@": path.join(appRoot, "src") } : {},
+    loader: { ".png": "empty", ".jpg": "empty", ".svg": "empty", ".webp": "empty" },
+  });
+  const mod = { exports: {} };
+  new Function("module", "exports", "require", result.outputFiles[0].text)(mod, mod.exports, require);
+  return mod.exports.INFORMATION_MODULE_CONTENT;
+}
+
+const modules = loadModules(path.resolve(srcArg));
+if (!modules) {
+  console.error("No INFORMATION_MODULE_CONTENT export found in " + srcArg);
+  process.exit(1);
+}
 
 const quote = (s) => JSON.stringify(s);
 
@@ -76,8 +120,14 @@ for (const [key, m] of Object.entries(meta)) {
       const old = fs.readFileSync(out, "utf8");
       const oldBody = old.split("-->\n\n").slice(1).join("-->\n\n");
       if (oldBody === body) {
-        unchanged++;
-        continue;
+        // Same guide text: keep its date, but still pick up a new title,
+        // summary or keywords from guide-meta.json.
+        const oldDate = (old.match(/^last_updated: (.+)$/m) || [])[1];
+        if (oldDate) date = oldDate;
+        if (old === frontMatter(m, key, lang, date) + NOTE + body) {
+          unchanged++;
+          continue;
+        }
       }
     }
     fs.writeFileSync(out, frontMatter(m, key, lang, date) + NOTE + body);

@@ -24,16 +24,18 @@ This knowledge base is read by players (and by the help agent), so accuracy matt
 
 These files come from `informationModules.ts` in the app and must not be edited by hand:
 
-`03-matches/quick-match`, `03-matches/league-match`, `03-matches/match-preparation`, `01-team/playing-xi`, `04-tactics/field-setting`, `04-tactics/stadiums-and-pitches`, `02-market/signing-market` (English and Bangla).
+`03-matches/quick-match`, `03-matches/league-match`, `03-matches/match-preparation`, `03-matches/challenge`, `01-team/playing-xi`, `04-tactics/field-setting`, `04-tactics/stadiums-and-pitches`, `02-market/signing-market`, `02-market/auction-draw`, `02-market/trade-centre` (English and Bangla).
 
-To update them:
+To update them, point the script at the app's guide file in a checkout of the web app that has its packages installed (`npm install`):
 
 ```bash
-node scripts/sync-guides.js /path/to/informationModules.ts
+node scripts/sync-guides.js /path/to/spinthewicket-web/src/constants/informationModules.ts
 npm run index
 ```
 
-The script only rewrites a file when its content really changed, so `last_updated` stays accurate. If you add a new guide module in the app, add an entry for it in `scripts/guide-meta.json` (path, title, summary, keywords). The script warns when a module in the app has no entry.
+The guide file imports numbers from other app files, so the script bundles it with the esbuild the web app already has. This repo needs no install. Without one, pass a `.cjs` or `.json` export of `INFORMATION_MODULE_CONTENT` instead.
+
+The script only moves `last_updated` when a guide's text really changed, so the date stays accurate. A new title, summary or keywords in `guide-meta.json` is still written, with the old date. If you add a new guide module in the app, add an entry for it in `scripts/guide-meta.json` (path, title, summary, keywords). The script warns when a module in the app has no entry.
 
 ## Adding a new page
 
