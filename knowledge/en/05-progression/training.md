@@ -88,6 +88,7 @@ Each trained player has an **ability** level, shown as a percentage. It starts a
 
 - every **league or Global Cup match** the player plays
 - a bit more when the **team doesn't win**
+- a bit more after a **poor match**: the player batted or bowled but earned very few performance points
 - a lot more if the player's career stats **no longer meet the requirements** of the level they hold
 - **sitting on the bench** for several matches in a row also wears it down fast
 
