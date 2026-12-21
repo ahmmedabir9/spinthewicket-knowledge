@@ -1,18 +1,20 @@
 ---
 title: "Signing Market"
 summary: "How to sign free agents: recommended picks, filters, Potential Playing XI, Scout, offers and price, decision windows, how players decide, results, squad delivery, History and pool quotas."
-keywords: ["signing market", "free agent", "offer", "decision window", "sealed bid", "scout", "recommended", "pool quota", "history", "ready to add", "watchlist", "outbid"]
+keywords: ["signing market", "free agent", "offer", "decision window", "sealed bid", "scout", "recommended", "pool quota", "history", "ready to add", "watchlist", "outbid", "over quota", "quota release", "championship"]
 language: en
 audience: players
 source: in-app-guide
 source_key: signing-market
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 <!-- This file is generated from the in-app help guide by scripts/sync-guides.js. Do not edit it by hand: change the guide in the app, then re-run the script. -->
 
 # Signing Market — How It Works
 
-The Signing Market is how you build your squad. It stays **open for the whole mid-season** — no rounds, no admin timers. Every unclaimed player is a free agent, and each offer plays out on its own clock: sign instantly when nobody else wants the player, or trigger a short **decision window** when rivals do. The market closes automatically when the season moves into the finale or retention stage.
+The Signing Market is how you build your squad. It stays **open all season, pre-season included** — it only closes for everyone while the Championship is played, and for your club alone while it is playing a **live match**. A running series, knockout or Global Cup does not close it: buy and sell between matches. Outside a pre-season **auction** (below) there are no rounds and no admin timers. Every unclaimed player is a free agent, and each offer plays out on its own clock: sign instantly when nobody else wants the player, or trigger a short **decision window** when rivals do. The market closes automatically when the season moves into the finale or retention stage.
+
+In a **Golden League** the league admin can also **pause** the market at any time. While it is paused no new offers can be sent; offers still being decided are cancelled and their coins come back to you. Players you have already won can still be added, releases carry on, and every manager is told when it pauses and reopens.
 
 ## The Flow
 
@@ -42,7 +44,7 @@ Tap the **XI** icon to see the best XI you could field right now from three sour
 
 ## Scout Tab
 
-The Scout analyses your squad (offers included) against 12 tactical balance rules and ranks what to do:
+The Scout analyses your squad (offers included) against the tactical balance rules and ranks what to do:
 
 - **Missing** (critical) — archetypes you don't have, and any players needed just to **complete your XI**
 - **Upgrade** — a clearly better, affordable, quota-legal free agent exists at a position you own
@@ -74,6 +76,22 @@ When you offer on a player, the market measures **real competition** — which o
 - **Modify or withdraw** any time while the window is open. Withdrawing the only offer collapses the window.
 - Watchlisted players notify you the moment a rival opens a window on them
 
+## Auction Rounds (Pre-Season)
+
+Your league admin can switch the market to **auction** during pre-season. It changes how offers work until the admin switches it off or the season starts:
+
+- **Every offer is the base price.** Nobody can change it, so price gives no club an edge.
+- **League rank doesn't count either.** Top of the table or bottom, every club starts level.
+- **Only Squad Need and Playing Time decide** — need counts three times as much as playing time. The club that needs the player most, and can give them the most game time, has the best chance.
+- **No timers, no instant decisions.** Every offer joins the **current round** and waits.
+- **The admin ends the round and the live draw starts.** Players are drawn one at a time, highest OVR first, and the whole league can watch the clubs' cards spin for each one.
+- **Your interest is checked again at the draw.** Just before a player is drawn, every club's interest is worked out again against its squad at that moment — players it won earlier in the same draw included. Win a leg-spinner and your chance for the next leg-spinner drops, so one club can't collect every player of the same kind.
+- **You can withdraw** while the round is open. Once the admin has ended it, offers are locked until the draw is over.
+- **A report** follows every round: who signed where, each club's chance for each player, wins against expected wins, and coins spent. Every member can read it — tap **Last round's report** on the market page.
+- **The next round opens straight away.** Rounds carry on until the admin switches auction off. Starting the season closes the current round, draws the rest of it at once, and switches auction off.
+
+Before the first round opens, player pools are recalculated and any player still deciding in a decision window decides first.
+
 ## How Players Decide
 
 It is **not highest-bidder-wins**. Players weigh squad need, playing time, offer price, and team prestige, then all valid offers enter a **weighted draw** — the best-fitting team has the best chance, but a close second can still win. The best-managed squad wins over time, not the richest one. If every offer is below the player's floor, they reject everyone and stay on the market.
@@ -96,6 +114,7 @@ The only exception is a **full squad (25)**: the signing waits in an amber **Rea
 - **Add** — delivers the waiting signing once a slot is free
 - **Replace** — pick who to release; your squad is sorted by similarity to the incoming player, most redundant first
 - Unclaimed signings expire back to the market after 72 hours (with a refund)
+- When the Championship starts, a signing still waiting in **Ready to Add** expires the same way, with a refund
 
 You can keep offering even at 25 players — the cap only applies to delivery.
 
@@ -106,6 +125,7 @@ Players are split into **5 OVR pools** (**A** highest → **E** lowest) and ever
 - Your pool count = **roster + active offers** — you can't stack offers you couldn't fit
 - Remainder slots go to **higher-ranked teams first**
 - Offers that would breach a quota are blocked up front — the **Open** view and the quota-aware recommendations already hide those players
+- If your squad ends up **over quota** (for example after your rank changes), the app tells you and gives you a deadline. Choose who goes from the **Retention** tile; each released player refunds their full base price. Until it is resolved you can't send signing offers or trades, play Quick Match, or join tournaments or the Global Cup. If the deadline passes, the release is made for you
 
 ## Tips
 

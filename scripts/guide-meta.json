@@ -2,26 +2,26 @@
   "quick-match": {
     "path": "03-matches/quick-match",
     "title": "Quick Match",
-    "summary": "Fast one-off match against a bot opponent close to your team strength. Covers opponent selection, rewards, stars and the quick-match leaderboard.",
-    "keywords": ["quick match", "bot opponent", "change opponent", "stars", "leaderboard", "rewards"]
+    "summary": "Quick Match against an opponent matched to your team strength: energy, the monthly season, stars, the tier ladder, rewards, the season-end bonus and the leaderboard.",
+    "keywords": ["quick match", "energy", "season", "stars", "ladder", "tier", "rewards", "season bonus", "leaderboard", "opponent"]
   },
   "league-match": {
     "path": "03-matches/league-match",
     "title": "League Match",
-    "summary": "How a league match works from ready-up and toss through ball-by-ball play (spinner, play styles, probability meter) to match tabs, autoplay and the match room.",
-    "keywords": ["league match", "toss", "spinner", "spin", "fast play", "play style", "probability meter", "autoplay", "scorecard", "match room", "pitch types"]
+    "summary": "How a league match works: the Ready steps, the toss, ball-by-ball play (wheel, play styles, probability meter, powerplay, rhythm), match tabs, Auto Play and takeover, Skip and Match chat.",
+    "keywords": ["league match", "ready", "toss", "wheel", "spin", "play style", "defensive", "balanced", "aggressive", "probability meter", "powerplay", "rhythm", "auto play", "take control", "skip", "match chat", "batting approach", "scorecard", "pitch types"]
   },
   "match-preparation": {
     "path": "03-matches/match-preparation",
     "title": "Match Preparation and Focus Boost",
     "summary": "Six preparation tasks before a league match, each worth +0.25 Focus Boost (max +1.5) applied to every player for that match, plus the focus level names.",
-    "keywords": ["match preparation", "focus boost", "prepare", "tasks", "focus level", "scout opponent", "train 4 players"]
+    "keywords": ["match preparation", "focus boost", "prepare", "tasks", "focus level", "scout opponent", "train 4 players", "tactical playing xi"]
   },
   "playing-xi": {
     "path": "01-team/playing-xi",
     "title": "Playing XI",
-    "summary": "Building and managing your Playing XI: Auto Build, Reserve, Tactical Balance (12 criteria), batting order zones, bowling order, formation, batting strategy, autoplay, captain, Super Over squad and team rules.",
-    "keywords": ["playing xi", "auto build", "reserve", "tactical balance", "batting order", "bowling order", "formation", "captain", "super over", "conservative", "standard", "attacking", "out of position"]
+    "summary": "Building and managing your Playing XI: Auto Build, Reserve, Team balance (10 boxes), batting order zones, bowling order, formation, batting approach, captain, Super Over squad and team rules.",
+    "keywords": ["playing xi", "auto build", "reserve", "team balance", "batting order", "bowling order", "formation", "captain", "super over", "conservative", "standard", "attacking", "approach", "out of position", "five bowlers"]
   },
   "field-setting": {
     "path": "04-tactics/field-setting",
@@ -39,6 +39,24 @@
     "path": "02-market/signing-market",
     "title": "Signing Market",
     "summary": "How to sign free agents: recommended picks, filters, Potential Playing XI, Scout, offers and price, decision windows, how players decide, results, squad delivery, History and pool quotas.",
-    "keywords": ["signing market", "free agent", "offer", "decision window", "sealed bid", "scout", "recommended", "pool quota", "history", "ready to add", "watchlist", "outbid"]
+    "keywords": ["signing market", "free agent", "offer", "decision window", "sealed bid", "scout", "recommended", "pool quota", "history", "ready to add", "watchlist", "outbid", "over quota", "quota release", "championship"]
+  },
+  "auction-draw": {
+    "path": "02-market/auction-draw",
+    "title": "Auction Draw",
+    "summary": "When a league admin runs a pre-season auction, how the draw decides which interested club signs each player: tickets, chances, the spin, and why the club that needs a player more gets a bigger chance.",
+    "keywords": ["auction", "auction draw", "draw", "tickets", "chance", "lucky dip", "pre-season", "admin", "interest"]
+  },
+  "trade-centre": {
+    "path": "02-market/trade-centre",
+    "title": "Trade Centre",
+    "summary": "Trading players and coins with other clubs in your league: Explore, the Trade block, building a deal, counter-offers, the 48-hour expiry, the rules every trade must pass and when the Trade Centre is closed.",
+    "keywords": ["trade", "trade centre", "trade center", "trade block", "swap", "counter offer", "propose", "accept", "decline", "transfer"]
+  },
+  "challenge": {
+    "path": "03-matches/challenge",
+    "title": "Challenge",
+    "summary": "The one-over Challenge mode anyone can play: the toss, six balls and two wickets each, the wheel's odds, Golden Ball tie-breaks, playing a friend or Pass & Play, leaderboards and keeping your progress when you sign in.",
+    "keywords": ["challenge", "one over", "golden ball", "wheel", "leaderboard", "weekly", "challenge a friend", "pass and play", "guest", "sign in"]
   }
 }

@@ -63,7 +63,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 
 | Change | What to do |
 |---|---|
-| An in-app guide changed | Run `npm run sync -- path/to/informationModules.ts`, then `npm run index` |
+| An in-app guide changed | Run `npm run sync -- path/to/spinthewicket-web/src/constants/informationModules.ts` (web app with packages installed), then `npm run index` |
 | A hand-written page changed | Edit the file, update `last_updated`, run `npm run index` |
 | New page | Copy the front matter from another file, add the page, run `npm run index` |
 | New announcement or campaign | Follow [community/README.md](community/README.md) |

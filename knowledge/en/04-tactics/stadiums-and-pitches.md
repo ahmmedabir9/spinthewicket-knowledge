@@ -6,7 +6,7 @@ language: en
 audience: players
 source: in-app-guide
 source_key: stadiums
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 <!-- This file is generated from the in-app help guide by scripts/sync-guides.js. Do not edit it by hand: change the guide in the app, then re-run the script. -->
 
@@ -17,7 +17,7 @@ Every match is played at a stadium, and every stadium has a **pitch type**. The 
 ## How the Pitch Boost Works
 
 - Each player carries hidden **pitch attributes** — a small bonus or penalty for each pitch type.
-- On match day the engine adds this on top of the player's base rating, home-country boost, and training boost.
+- On match day the engine adds this on top of the player's base rating and training boost.
 - **+1** = mild advantage, **+2** = strong advantage, **+3** = elite dominance.
 - **−1** = mild weakness, **−2** = a real vulnerability.
 - It reflects real cricket: where a player grew up, the technique they built, and the kind of cricket they play.
