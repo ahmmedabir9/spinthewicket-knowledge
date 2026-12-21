@@ -26,7 +26,7 @@ Before every league match you can complete a few quick tasks. Each task you fini
 ## The 6 Tasks
 
 ### 1. Train 4 Players · +0.25
-Complete **4 training sessions** on any of your squad players. Once you've trained four, this task is done for your next league match.
+Claim training on **4 different players** in your squad. Once four have trained, this task is done for your next league match.
 
 ### 2. Review Fielding · +0.25
 Open your **Fielding** page and review your fielding setup. Just visiting and checking your presets completes it.

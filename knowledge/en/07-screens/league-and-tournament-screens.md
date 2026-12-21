@@ -1,28 +1,41 @@
 ---
 title: "Screens: tournaments, series, points tables, rankings and teams"
-summary: "Screenshots and descriptions of the tournament list, the New Tournament wizard (format, trophy, clubs, name), series and championship pages, completion popups, the archive, rankings, and the Teams pages (overview, squad, fixtures, results)."
-keywords: ["tournament", "new tournament", "wizard", "bilateral series", "knockout cup", "tri-series", "championship", "points table", "groups", "archive", "player rankings", "team rankings", "teams", "team page", "fixtures", "results", "screenshot"]
+summary: "Screenshots and descriptions of the Tournaments page, the New tournament wizard (format, trophy, clubs, name) with all four formats including the Playoff Cup, challenging a rival to a series, series and championship pages, points tables, the end-of-tournament recap, the archive and its filter, rankings, and the Teams pages."
+keywords: ["tournament", "new tournament", "create tournament", "wizard", "bilateral series", "knockout cup", "tri-series", "playoff cup", "challenge a rival", "championship", "best thirds", "best others", "filter archive", "points table", "groups", "archive", "player rankings", "team rankings", "teams", "team page", "fixtures", "results", "screenshot"]
 language: en
 audience: players
 source: hand-written
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 
 # Screens: tournaments, series, points tables, rankings and teams
 
 Rules behind these screens: [Tournaments and seasons](../05-progression/tournaments-and-seasons.md), [Match formats and scoring](../03-matches/match-formats-and-scoring.md).
 
+The screenshots on this page were taken in October 2026, so a few labels in them are older. The descriptions match the app today.
+
 ## Tournament list and creation
 
-![Tournaments list with an in-progress series and New Tournament button](../../../screenshots/league/tournaments-list.webp)
+![Tournaments list with an in-progress series and the create button](../../../screenshots/league/tournaments-list.webp)
 
-**What you see:** the **Tournaments** page with an **In progress** counter and a **New Tournament** button at the top right. Each running tournament is a card with its name, type tag (for example **Bilateral Series**), the teams, the end date, **Players to watch** and an **Enter** button. An **Archive** row at the bottom opens finished tournaments.
+**What you see:** the **Tournaments** page with an **In progress** counter at the top. League admins see a **Create** button there (it read New Tournament when this screenshot was taken); other managers see **Challenge**. Each running tournament is a card with its name, type tag (for example **Bilateral Series**), the teams, the end date, **Players to watch** and an **Enter** button. The last card in the deck is **New tournament** ("Pick a format, a trophy and a field. Four steps.", button **Set it up**) for admins, or **Challenge a rival** ("One rival, ten overs a side, best of three or five.", button **Send a challenge**) for managers. An **Archive** row at the bottom opens finished tournaments.
 
-The **New Tournament** button opens a four-step wizard. A progress bar at the top shows the step (01 / 04 and so on) and an X closes it.
+**Challenge a rival** (any manager, mid-season): pick the **Opponent**, the **Trophy**, **Best of** 3 or 5 and a **Series name**, then **Send challenge**. The rival gets a **Series Invitation** with **Accept Series** and **Reject**.
+
+Admins' **Create** opens a four-step wizard, **New tournament**. A counter at the top shows the step (01 / 04 and so on) and an X closes it.
 
 ![New tournament wizard step 1 choose the format](../../../screenshots/league/new-tournament-format.webp)
 
-**Step 01 - Choose the format:** swipe through the formats. The one in the middle decides how fixtures are drawn and how many clubs can enter. Here **Bilateral Series** is shown: "Exactly 2 teams. Two clubs, back to back. Most wins takes the trophy." with tags **10 overs** and **Up to 5 rounds**. A **Tri-series** card is visible at the edge, and **Knockout Cup** is another format. Tap **Use this format**.
+**Step 01 - Choose the format:** "Swipe either way. The format in the middle decides how the fixtures are drawn — and how many clubs you can enter." Then tap **Use this format**. The four formats:
+
+| Format | Clubs | Card text | Tags |
+|---|---|---|---|
+| **Bilateral Series** | Exactly 2 teams | "Two clubs, back to back. Most wins takes the trophy." | 10 overs · Up to 5 rounds |
+| **Tri-Series** | Exactly 3 teams | "Three clubs play everyone, then the top two meet in a final." | 10 overs · Up to 2 rounds |
+| **Knockout Cup** | 4, 8 or 16 teams | "Straight elimination. Lose once and the run is over." | 10 overs · Bracket |
+| **Playoff Cup** | 4–8 teams | "A table first, then a four-match playoff for the top four." | 10 overs · Bracket |
+
+The screenshot shows **Bilateral Series**.
 
 ![New tournament wizard step 2 pick the trophy](../../../screenshots/league/new-tournament-trophy.webp)
 
@@ -30,17 +43,17 @@ The **New Tournament** button opens a four-step wizard. A progress bar at the to
 
 ![New tournament wizard step 3 enter the clubs](../../../screenshots/league/new-tournament-clubs.webp)
 
-**Step 03 - Enter the clubs:** a grid of club crests. Tap a crest to enter that club. For the Knockout Cup the text says "This format needs 4, 8 or 16 teams." At the bottom a counter shows how many clubs are entered and a green **Field is legal** tick appears when the number is valid. Tap **Confirm the field**.
+**Step 03 - Enter the clubs:** a grid of club crests. Tap a crest to enter that club. The text says what the format needs, for example "This format needs 4, 8 or 16 teams." for the Knockout Cup or 4–8 teams for the Playoff Cup. Once the season has started, only the clubs in that season can play. At the bottom a counter shows how many clubs are entered and a green **Field is legal** tick appears when the number is valid. Tap **Confirm the field**.
 
 ![New tournament wizard step 4 name it](../../../screenshots/league/new-tournament-name.webp)
 
-**Step 04 - Name it:** a summary card with the name, type tag and the entered clubs, a **Tournament name** box (with a character counter), and a note: "Every match is ten overs. The full fixture list is drawn as soon as you create this - teams can't be added or removed afterwards." Tap **Create tournament**.
+**Step 04 - Name it:** a summary card with the name, type tag and the entered clubs, a **Tournament name** box (3 to 48 characters, with a counter), and for series a **Best of** choice (3 or 5 matches) or, for the Tri-Series, **Rounds** (1 or 2). A note says: "Every match is ten overs. The full fixture list is drawn as soon as you create this — teams can't be added or removed afterwards." Tap **Create tournament**. (Cups and the Tri-Series add their later rounds, such as the final, as results come in.)
 
 ![Tournament registering progress screen](../../../screenshots/league/tournament-registering.webp)
 
 ![Tournament under way confirmation with clubs listed](../../../screenshots/league/tournament-under-way.webp)
 
-**What you see:** a short progress list (Registering, Entering clubs, Drawing the fixtures) and then "On the calendar - Knockout Cup is under way", for example "2 fixtures drawn across 4 clubs. Every manager entered has been told." The button is **Open the tournament**.
+**What you see:** a short progress list (Registering, Entering clubs, Drawing the fixtures, Engraving the trophy) and then "On the calendar - Knockout Cup is under way", for example "2 fixtures drawn across 4 clubs. Every manager entered has been told." The button is **Open the tournament**.
 
 ![Tournament started popup showing the field of four teams](../../../screenshots/league/tournament-started-popup.webp)
 
@@ -62,17 +75,15 @@ The **New Tournament** button opens a four-step wizard. A progress bar at the to
 
 ![Championship points table split into groups](../../../screenshots/league/points-groups.webp)
 
-**What you see (Points tab, championship):** standings split into **Group A, B, C** and so on, each with a "Top 2 qualify" label. Columns are team, **M** (matches), **W**, **L** and **PTS (NRR)**.
+**What you see (Points tab, championship):** standings split into **Group A, B, C** and so on. Each group has a label saying who goes through: **Top 2 qualify** with two or four groups, and **Top 2 + 2 best others qualify** with three groups (a league of 11 clubs). Columns are team, **M** (matches), **W**, **L** and **PTS (NRR)**.
 
 ## Finishing a tournament
 
-![Series complete popup with finish, record, player of the tournament and rewards](../../../screenshots/league/series-complete-popup.webp)
-
-**What you see:** "<Series> is complete", the winner ("Athletico Madrid take the title"), **Your finish** (here Runner-up), your played, won, lost and tied counts, the **Player of the Tournament** card, and **Rewards** (coins and XP; in this example +1,775,900 coins and +400 XP for a runner-up in a 5-match series). Buttons: **Close** and **View tournament**.
+**What you see when a tournament ends:** a popup with the trophy, a tag ("Season N Championship", "Series" or "Cup"), the tournament name, and **See recap**. The recap plays one screen at a time: "The end of" the tournament with its teams and matches, **Most runs**, **Most wickets**, **Player of the tournament** (or **Player of the series**), the **Champions** (or **Series winners**, **Cup winners**), and, if your club won or finished second, your prize: **Title reward** or **Tournament rewards** with the coins and XP. See [Match rewards](../03-matches/match-rewards.md).
 
 ![Completed series page with winner banner and awards](../../../screenshots/league/series-complete-home.webp)
 
-**What you see:** the series home after it ends. The status reads **Completed**, a **Winner** banner shows the champion, the head-to-head result is final, and a **Tournament Awards** section lists **Best Player**, **Golden Ball** and **Golden Bat**.
+**What you see:** the series home after it ends. The status reads **Completed**, a **Winner** banner shows the champion, the head-to-head result is final, and a **Tournament Awards** section lists **Best Player**, **Golden Bat** and **Golden Ball** (a player who wins two awards gets one card), followed by the **Team of the Tournament**.
 
 ![Season championship started popup showing 16 teams](../../../screenshots/league/championship-started-popup.webp)
 
@@ -80,7 +91,9 @@ The **New Tournament** button opens a four-step wizard. A progress bar at the to
 
 ![Tournament archive list of finished tournaments](../../../screenshots/league/tournament-archive.webp)
 
-**What you see:** the **Archive** of finished tournaments. Each row shows the name, type (**Championship**, **Knockout Cup**, **Bilateral Series**, **Tri-series**), number of teams, date or season, a **Won** label with the winner's crest, and an arrow to open it. Filter button at the top right.
+**What you see:** the **Archive** ("Finished tournaments"). Each row shows the name, the format (**Championship**, **Bilateral Series**, **Tri-Series**, **Knockout Cup**, **Playoff Cup**, **Global Cup** and so on), the season, number of teams and month, a **Won** label with the winner's crest, and an arrow to open it. Global Cups your league's clubs played in are listed too.
+
+The filter button at the top right opens **Filter archive**: search by **Tournament name**, then **Category** (Championship, Series, Cup, Global Cup), **Format** (including **Playoff Cup**), **Season** and the clubs that took part. Tap **Show results**, or **Clear all**.
 
 ## Rankings
 

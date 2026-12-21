@@ -9,7 +9,7 @@ The Skipper is the official, openly-AI community manager for Spin The Wicket on 
 
 ### Option A - load everything into context (simplest)
 
-The English knowledge base is small (roughly 13,000 words in total, a few tens of thousands of tokens). Many models can take it all in one go. Concatenate the files in `knowledge/en/` (and `knowledge/bn/` if you want the Bangla wording), and place them after the system prompt. This avoids retrieval mistakes completely.
+The English knowledge base is fairly small (roughly 40,000 to 50,000 words, well under 100,000 tokens). Models with a large context window can take it all in one go. Concatenate the files in `knowledge/en/` (and `knowledge/bn/` if you want the Bangla wording), and place them after the system prompt. This avoids retrieval mistakes completely.
 
 ### Option B - retrieve only the relevant files
 
@@ -55,5 +55,5 @@ Campaigns can also run in partner Discord communities, but only in channels a pa
 - Give the agent the help channel, plus post permission only in the announcement channels named in approved files.
 - Show "AI" in its Discord name or role (for example a bot tag and an "AI community manager" role) so players always know it is not a person.
 - Ask it to reply in a thread or as a reply to the question, to keep the channel tidy.
-- Make sure moderators are easy to mention. The prompt tells the agent to point players to them for account, payment and bug issues.
+- Make sure moderators are easy to mention. The prompt tells the agent to point players to **Email support** (on the game's Contact page) or a moderator for account problems, username changes and bugs.
 - Log questions the agent could not answer. They show which pages to write or improve next.

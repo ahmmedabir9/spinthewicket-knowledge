@@ -12,7 +12,7 @@ last_updated: 2026-12-21
 
 # Signing Market — How It Works
 
-The Signing Market is how you build your squad. It stays **open all season, pre-season included** — it only closes for everyone while the Championship is played, and for your club alone while it is playing a **live match**. A running series, knockout or Global Cup does not close it: buy and sell between matches. Outside a pre-season **auction** (below) there are no rounds and no admin timers. Every unclaimed player is a free agent, and each offer plays out on its own clock: sign instantly when nobody else wants the player, or trigger a short **decision window** when rivals do. The market closes automatically when the season moves into the finale or retention stage.
+The Signing Market is how you build your squad. It stays **open all season, pre-season included** — it only closes for everyone while the Championship is played, and for your club alone while it is playing a **live match**. A running series, knockout or Global Cup does not close it: buy and sell between matches. Outside a pre-season **auction** (below) there are no rounds and no admin timers. Every unclaimed player is a free agent, and each offer plays out on its own clock: sign instantly when nobody else wants the player, or trigger a short **decision window** when rivals do. The market closes automatically when the season moves into the Championship finale.
 
 In a **Golden League** the league admin can also **pause** the market at any time. While it is paused no new offers can be sent; offers still being decided are cancelled and their coins come back to you. Players you have already won can still be added, releases carry on, and every manager is told when it pauses and reopens.
 
@@ -31,7 +31,7 @@ In a **Golden League** the league admin can also **pause** the market at any tim
 With no filters applied, the Market tab shows ~20 players picked for **your team**: they fill your XI gaps, respect your quota, and cover every position. Tap **Shuffle** for a fresh mix, or **Browse all** for the full grid.
 
 ### Search & Filters
-Search by name, or open the filter modal for role, batting order & style, bowling type, style keywords, OVR range, pools, nationality, legends, and your **watchlist**. The **Open / All** switch hides players your quota can't fit (Open is the default). Applied filters show as pills — tap a pill to remove it.
+Search by name, or open the filter modal for role, batting order & style, bowling type, style keywords, OVR range, pools, nationality, legends, and your **watchlist**. The **Open For You** / **All Players** switch hides players your quota can't fit (**Open For You** is the default). Applied filters show as pills — tap a pill to remove it.
 
 ### Header Tools
 - **Shield icon** — your pool quotas (A–E) at a glance
@@ -122,9 +122,9 @@ You can keep offering even at 25 players — the cap only applies to delivery.
 
 Players are split into **5 OVR pools** (**A** highest → **E** lowest) and every team has a per-pool quota:
 
-- Your pool count = **roster + active offers** — you can't stack offers you couldn't fit
+- Your pool count = **roster + active offers + signings waiting in Ready to Add** — you can't stack offers you couldn't fit
 - Remainder slots go to **higher-ranked teams first**
-- Offers that would breach a quota are blocked up front — the **Open** view and the quota-aware recommendations already hide those players
+- Offers that would breach a quota are blocked up front — the **Open For You** view and the quota-aware recommendations already hide those players
 - If your squad ends up **over quota** (for example after your rank changes), the app tells you and gives you a deadline. Choose who goes from the **Retention** tile; each released player refunds their full base price. Until it is resolved you can't send signing offers or trades, play Quick Match, or join tournaments or the Global Cup. If the deadline passes, the release is made for you
 
 ## Tips

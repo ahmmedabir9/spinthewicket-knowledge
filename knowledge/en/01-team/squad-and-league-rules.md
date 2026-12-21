@@ -1,36 +1,37 @@
 ---
 title: "Squad and league rules"
-summary: "League-level settings that shape your team: squad size, starting balance, home-player rules, legend limits, joining a league, and the rules a valid Playing XI must follow."
-keywords: ["league settings", "squad size", "squad cap", "starting balance", "home players", "home boost", "legends", "playing xi rules", "join league", "membership", "league rules"]
+summary: "The rules that shape your team: the 25-player squad cap, starting coins by league level, home-player and legend rules, up to 16 clubs per league, one active league per manager, more than one team only with the Golden League Pass, and the rules a valid Playing XI must follow."
+keywords: ["league settings", "squad size", "squad cap", "25 players", "max squad", "starting balance", "starting coins", "home players", "home boost", "legends", "playing xi rules", "five bowlers", "bowling level 20", "max teams", "league full", "16 teams", "one league", "multiple teams", "two teams", "golden league pass", "join league", "league rules"]
 language: en
 audience: players
 source: hand-written
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 
 # Squad and league rules
 
-Each league is configured by its managers (admins). The same game can therefore feel different from league to league. **When a number below says "set by the league", check your own league's settings.**
+Some rules are the same in every league. Others are set by the league's owner or admins. **When a rule below says "set by the league", check your own league's settings.**
 
-## What a league controls
+## Rules in every league
+
+| Rule | What it means |
+|---|---|
+| Squad cap | **25 players** per team, in every league. You can keep making offers at 25, but a new signing waits in **Ready to Add** until you make room. See [Signing Market](../02-market/signing-market.md). |
+| Starting coins | A new team starts with **1M coins per league level**, at least **5M** and at most **40M**. The amount shows as **Starting coins** on the last step of creating your team. Teams in a first league start with 20M. See [XP and levels](../05-progression/xp-and-levels.md). |
+| Clubs per league | Up to **16 clubs**. When a league is full you see "This league is full (16 teams)." A first league has 4 clubs. |
+| One active league | You play in **one league at a time**. Joining another league means leaving your current one. |
+| One team per manager | Each manager runs one team. More than one team per manager comes only with the [Golden League Pass](../06-reference/golden-league-pass.md), and the league must switch on **Multiple teams per member**. |
+| Pool quotas | Limits on how many players of each quality you can hold. See [Pool quotas](../02-market/pool-quotas.md). |
+
+## Rules set by the league
 
 | Setting | What it does |
 |---|---|
-| Home country | Players from this country can get a **home boost** to their rating. |
-| Home player boost | A bonus of 0 to +5 added to the effective rating of home-country players. |
-| Minimum home players in the XI | Forces you to include a minimum number of home-country players (0 to 11). |
-| Maximum legends in the XI | Limits how many legend players you can play at once. |
-| Starting balance | The coins each team starts with. Set by the league. A brand-new team in the first-run flow showed a balance of 20M. |
-| Squad size cap | The maximum number of players a team can hold. Set by the league (the Signing Market guide refers to a 25-player squad cap, and the Full Squad screen of one league showed 17 / 17). |
-| One team per user | Many leagues allow only one team per manager. |
+| Home country | The country used for the home-player rule below. It gives **no rating boost**. |
+| **Min home players per XI** | Your Playing XI must include at least this many players from the home country (0 to 11). The app unlocks this setting at league level 15. |
+| **Max legends per XI** | The most legend players allowed in one Playing XI. The app unlocks this setting at league level 10. |
 
-## Joining a league
-
-1. You request to join, or an admin invites you.
-2. The admin approves.
-3. You accept.
-
-Your membership becomes active only when both sides have agreed. Roles in a league are **owner**, **admin** and **member**.
+Admins can change these squad rules only in **pre-season**.
 
 ## Rules for a valid Playing XI
 
@@ -39,18 +40,24 @@ A Playing XI is valid only if all of these are true:
 1. Exactly **11 players**.
 2. The **captain** is one of the 11.
 3. At least **1 wicket-keeper**.
-4. At least **5 players** with a bowling rating above 0.
-5. It meets your league's **minimum home players** rule (if any).
-6. It stays within your league's **legend limit** (if any).
+4. At least **5 players with bowling level 20 or more**.
+5. Every player is within your **league level** (no player with a higher level requirement than the league).
+6. It meets your league's **minimum home players** rule (if any).
+7. It stays within your league's **legend limit** (if any).
 
-If the XI is invalid, you cannot go into the match with it. **Auto Build** takes all of these rules into account when it picks your XI. More detail on building it: [Playing XI](playing-xi.md).
+If the XI is invalid, you can't go into the match with it. **Auto Build** follows all of these rules when it picks your XI. More on building it: [Playing XI](playing-xi.md).
 
 ## Bowling limits
 
-- Each bowler has a maximum number of overs, roughly the match length divided by 5 (so about 2 overs in a 10-over match).
-- A bowler cannot bowl two overs in a row.
+- Each bowler can bowl at most one fifth of the overs (2 overs in a 10-over match).
+- A bowler can't bowl two overs in a row.
+
+## Joining a league
+
+How to join, create or switch leagues: [Getting into a league](../00-start-here/getting-into-a-league.md).
 
 ## Related
 
 - Player quality quotas: [Pool quotas](../02-market/pool-quotas.md)
 - Ratings and what affects them: [Player roles and ratings](player-roles-and-ratings.md)
+- League levels: [XP and levels](../05-progression/xp-and-levels.md)

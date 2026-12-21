@@ -1,38 +1,48 @@
 ---
 title: "Match formats and scoring"
-summary: "Match length and phases, bowling rules, free hits, Super Over, tournament points, net run rate, and how performance points are earned."
-keywords: ["overs", "10 overs", "powerplay", "free hit", "super over", "tie", "points table", "net run rate", "NRR", "performance points", "win points", "bowling quota", "match types", "friendly"]
+summary: "Match length and the powerplay, bowling rules, free hits, the Super Over (repeated until there's a winner), match and knockout round names, tournament points and net run rate, how performance points are earned, and what Quick Matches, friendlies and the Global Cup count for."
+keywords: ["overs", "10 overs", "match length", "powerplay", "PP", "free hit", "super over", "tie", "tied super over", "points table", "net run rate", "NRR", "performance points", "win points", "bowling quota", "match types", "round of 16", "super 16", "quarter-final", "semi-final", "final", "qualifier", "eliminator", "friendly", "quick match stats"]
 language: en
 audience: players
 source: hand-written
-last_updated: 2026-10-02
+last_updated: 2026-12-21
 ---
 
 # Match formats and scoring
 
-## Length and phases
+## Length and the powerplay
 
-- A match is usually **10 overs per side** (the league sets this).
-- **Powerplay:** overs 1-3. **Normal Play:** overs 4-10.
-- The two phases matter for [fielding presets](../04-tactics/field-setting.md): in the Powerplay at most 2 fielders may stand in the outer circle, in Normal Play up to 5.
+- League fixtures, Championship, series, cups, Quick Matches and the Global Cup are all **10 overs a side**. Only a [friendly](friendly.md) can be shorter or longer (5, 10, 15 or 20 overs). [Challenge](challenge.md) is one over each.
+- **Powerplay:** the first 30% of the overs, rounded up. That's **3 overs** in a 10-over match (2 in 5 overs, 5 in 15, 6 in 20). **PP** shows on the scoreboard while it lasts. A Super Over has no powerplay.
+- The rest of the innings is **Normal Play**. The two phases matter for [fielding presets](../04-tactics/field-setting.md): in the powerplay at most 2 fielders may stand in the outer circle, in Normal Play up to 5.
 
 ## Bowling rules
 
-- A bowler cannot bowl two overs in a row.
-- Each bowler has an over limit of about the match length divided by 5. In a 10-over match that is 2 overs.
-- At the end of every over the batters swap ends automatically.
+- A bowler can't bowl two overs in a row.
+- Each bowler can bowl up to a fifth of the overs: **2 overs** in a 10-over match.
+- At the end of every over the batters swap ends.
 
 ## Free hit
 
-After a **no-ball**, the next ball is a **free hit**. On a free hit the normal dismissals (bowled, caught, LBW) do not count. Only a **run-out** can dismiss the batter.
+After a **no-ball**, the next ball is a **free hit**. On a free hit the batter can't be bowled, caught or LBW. Only a **run-out** can dismiss them.
 
 ## Ties and the Super Over
 
-If both teams finish on the same score, a **Super Over** decides the match: one over each, played like a normal over. Each team nominates **3 batters and 1 bowler** from its Playing XI ahead of time (see [Playing XI](../01-team/playing-xi.md)). If you have not set a squad, the top 3 batters and the top bowler are picked automatically. If the Super Over is also level, the result can go to the team that hit more boundaries, or be declared a tie.
+If both teams finish on the same score, a **Super Over** decides it: one over each, and an innings ends early at 2 wickets.
 
-## Match types
+- You pick your Super Over side in the Ready steps (**Super over**: striker, non-striker, an anchor who comes in if one falls, and the bowler). See [League Match](league-match.md). If you don't, your highest-rated batters and bowler are used.
+- **If the Super Over is tied too, another Super Over is played, and so on until there's a winner.**
 
-Matches in a tournament are **group**, **qualifier**, **eliminator**, **semi-final** or **final** matches. **Quick Matches** are one-off games outside a tournament ([Quick Match](quick-match.md)).
+## Match and round names
+
+- Group and league matches show as **Group**.
+- Knockout rounds, as the app shows them:
+  - **Round of 16** (the match card says **Super 16**)
+  - **Quarter-finals** (card: **Quarter**; placeholders read "Quarter Final 1" and so on)
+  - **Semi-finals** (card: **Semi**)
+  - **Final**
+- The playoffs after a single table (Championship with 4–7 clubs, and the Playoff Cup) are **Qualifier 1**, **Eliminator**, **Qualifier 2** and **Final**. They're listed together as **Playoffs**.
+- Which rounds a competition has depends on its format and number of clubs: see [Tournaments and seasons](../05-progression/tournaments-and-seasons.md) and [The Global Cup](global-cup.md).
 
 ## Tournament points
 
@@ -40,18 +50,39 @@ Matches in a tournament are **group**, **qualifier**, **eliminator**, **semi-fin
 - Tie = **1 point**
 - Loss = **0 points**
 
-Teams on equal points are separated by **net run rate (NRR)**. See [Tournaments and seasons](../05-progression/tournaments-and-seasons.md).
+Teams on equal points are separated by **net run rate (NRR)**. Because a level score always goes to Super Overs, ties are rare.
 
 ## Performance points
 
-Every player earns **performance points** from a match. Points are added to the player's total, and that total is what you spend on [training](../05-progression/training.md).
+Players who bat or bowl in a match earn **performance points**. The points a player keeps are what you spend on [training](../05-progression/training.md). How they are worked out, in words:
 
-**Batting:** runs scored, plus 2 for each six, plus 1 for each four, plus 5 for reaching 50, plus 10 for reaching 100.
+- **Every ball counts.** Batters earn points for runs, a little extra for fours and sixes, and lose some when they're out. Bowlers earn points for dot balls and cheap balls, the most for wickets, and lose a little for expensive balls, wides and no-balls.
+- **Context matters.** A ball is worth more against a stronger opponent, in the powerplay and at the death, and in a tight chase.
+- **Milestones** add a small bonus: a fifty, a hundred, three wickets, five wickets.
+- **The result** gives the winning side's players a small bonus and the losing side's a small cut. This counts toward **Player of the Match**, not toward the points a player keeps.
+- A player never loses performance points because of one bad match: the worst a match can do is add nothing.
 
-**Bowling:** 15 for each wicket, plus 5 for a 3-wicket haul, plus 10 for a 5-wicket haul, plus dot balls bowled, plus a bonus based on economy (17 minus the economy rate, so it becomes a penalty above 17).
+The match total for each player shows on the result board (for example **POTM** with its points) and in the Summary tab.
 
-**Result:** +5 for a win, -5 for a loss, +1 for a tie.
+## What each kind of match counts for
+
+| | League and tournament matches | The Global Cup | Quick Match | Friendly |
+|---|---|---|---|---|
+| Points table | Yes | Cup groups only | No | No |
+| Season stats and records | Yes | No | No | No |
+| Career batting and bowling stats | Yes | Yes | No | No |
+| Team ranking points | Yes | Yes | No | No |
+| Performance points | Yes | Yes | Yes | No |
+| Training wear | Yes | Yes | No | No |
+| Coins, training tokens, XP | Yes | Yes | Yes (smaller) | No |
+| Match Preparation and Focus Boost | Yes | Yes | No | No |
+
+Quick Match also moves your stars and Quick Match season record. Rewards per match type: [Match rewards](match-rewards.md).
 
 ## After a match
 
-When a competitive match finishes, the game updates team results, player career stats and achievements, tournament standings, and the wear on trained players ([Training](../05-progression/training.md)). You also get a result screen with Man of the Match, top run-scorer and top wicket-taker, then a reward sequence (cash/tokens, XP, a career card and league rank).
+When a league match ends you see the result board: the score, the result line and three stand-outs, **POTM** (Player of the Match), **Top runs** and **Top wickets**. Then come the reward screens: coins, training tokens and XP, and when they apply a level-up, a career card and your new league rank. See [Match day screens](../07-screens/match-day-screens.md).
+
+## Related
+
+[League Match](league-match.md), [Deadlines and Auto Play](deadlines-and-auto-play.md), [Game modes](game-modes.md), [Tournaments and seasons](../05-progression/tournaments-and-seasons.md)
