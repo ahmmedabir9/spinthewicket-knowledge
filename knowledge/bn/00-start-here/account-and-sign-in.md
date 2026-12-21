@@ -110,4 +110,4 @@ Terms অনুযায়ী বয়স অন্তত ১৩ হতে হ
 
 ## আরও দেখুন
 
-[কোথায় খেলবেন](where-to-play.md) · [লিগে ঢোকা](getting-into-a-league.md) · [সাপোর্ট আর যোগাযোগ](../06-reference/support-and-contact.md) · [প্রথমবার খোলার স্ক্রিন (ইংরেজি)](../../en/07-screens/first-launch-and-team-creation.md)
+[কোথায় খেলবেন](where-to-play.md) · [লিগে ঢোকা](getting-into-a-league.md) · [সাপোর্ট আর যোগাযোগ](../06-reference/support-and-contact.md) · [প্রথমবার খোলার স্ক্রিন (ইংরেজি)](../07-screens/first-launch-and-team-creation.md)

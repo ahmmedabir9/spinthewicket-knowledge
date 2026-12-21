@@ -26,10 +26,10 @@ last_updated: 2026-12-21
 প্রতিটা মোডের বিস্তারিত:
 
 - [Quick Match](quick-match.md): মাসিক র‍্যাংকড ল্যাডারে একক ম্যাচ, এনার্জি আর স্টার সহ।
-- [Friendly](../../en/03-matches/friendly.md): লিগের আরেকটা ক্লাবের সাথে প্র্যাকটিস ম্যাচ। কিছুই কাউন্ট হয় না।
-- [Tournaments and seasons](../../en/05-progression/tournaments-and-seasons.md): Bilateral Series, Tri-Series, Knockout Cup, Playoff Cup আর সিজনের Championship।
+- [Friendly](friendly.md): লিগের আরেকটা ক্লাবের সাথে প্র্যাকটিস ম্যাচ। কিছুই কাউন্ট হয় না।
+- [Tournaments and seasons](../05-progression/tournaments-and-seasons.md): Bilateral Series, Tri-Series, Knockout Cup, Playoff Cup আর সিজনের Championship।
 - [The Global Cup](global-cup.md): অন্য লিগের ক্লাবদের সাথে কাপ, দিনে একটা ম্যাচ।
-- [Challenge](challenge.md) আর [Challenge lobby and profile](../../en/03-matches/challenge-lobby-and-profile.md): এক ওভারের ম্যাচ, সাপ্তাহিক লিডারবোর্ড।
+- [Challenge](challenge.md) আর [Challenge lobby and profile](challenge-lobby-and-profile.md): এক ওভারের ম্যাচ, সাপ্তাহিক লিডারবোর্ড।
 
 এখনো ক্লাব না বানালে Quick Match-এ **Create a club to play** আর The Global Cup-এ **Create a club to enter** দেখায়। বাকি মোডগুলো তবুও খোলা যায়।
 
@@ -37,7 +37,7 @@ last_updated: 2026-12-21
 
 - **বেশিরভাগ লিগে ছয়টা মোডই থাকে।**
 - **প্রথম লিগে** (যেটা **Choose for me** সেট আপ করে) শুধু **Quick Match**, **Championship** আর **Challenge** থাকে, তাই পিকারে "1 of 3" দেখায়। Friendly, Series & Cups আর The Global Cup প্রথম লিগে নেই। সেখানে Championship শুরু হলে Quick Match বন্ধ হয়ে যায়: "Quick Match is closed now that the Championship has started." দেখুন [Getting into a league](../00-start-here/getting-into-a-league.md)।
-- **Golden League সুইচ** দিয়ে লিগ অ্যাডমিন সাইনিং মার্কেট আর Trade Centre পজ করতে পারেন। এতে কোনো গেম মোড লুকায় না। দেখুন [Golden League Pass](../../en/06-reference/golden-league-pass.md)।
+- **Golden League সুইচ** দিয়ে লিগ অ্যাডমিন সাইনিং মার্কেট আর Trade Centre পজ করতে পারেন। এতে কোনো গেম মোড লুকায় না। দেখুন [Golden League Pass](../06-reference/golden-league-pass.md)।
 - **লিগ ছাড়াও** হোম থেকে [Challenge](challenge.md) খেলা যায় (**Play Challenge**)।
 
 ## যখন আপনার ক্লাবের জন্য কোনো মোড বন্ধ
@@ -57,4 +57,4 @@ last_updated: 2026-12-21
 
 ## রিলেটেড
 
-[Match rewards](match-rewards.md), [Match formats and scoring](../../en/03-matches/match-formats-and-scoring.md), [Deadlines and Auto Play](deadlines-and-auto-play.md), [Home and navigation screens](../../en/07-screens/home-and-navigation.md)
+[Match rewards](match-rewards.md), [Match formats and scoring](match-formats-and-scoring.md), [Deadlines and Auto Play](deadlines-and-auto-play.md), [Home and navigation screens](../07-screens/home-and-navigation.md)

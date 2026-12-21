@@ -48,7 +48,7 @@ last_updated: 2026-12-21
 
 **Create a league** ট্যাপ করে ধাপগুলো পার করুন: **Name your league** (নাম আর কোড), **Choose a home nation** আর **Pick a crest**, তারপর কনফার্ম। আপনি হবেন লিগের মালিক, আর এরপর নিজের টিম বানাবেন।
 
-মালিক হিসেবে লিগ আপনি চালাবেন: বন্ধুদের ইনভাইট, জয়েন রিকোয়েস্ট অ্যাক্সেপ্ট, হাউস রুলস সেট করা আর সিজন শুরু করা। সিজনে অন্তত ২টা ক্লাব লাগে, আর সিজন কখনো নিজে থেকে শুরু হয় না। [Getting started](../05-progression/getting-started-checklist.md)-এর **Run your league** ধাপগুলো পথ দেখাবে। মালিক আর অ্যাডমিনরা [Golden League Pass](../../en/06-reference/golden-league-pass.md)-ও চাইতে পারেন।
+মালিক হিসেবে লিগ আপনি চালাবেন: বন্ধুদের ইনভাইট, জয়েন রিকোয়েস্ট অ্যাক্সেপ্ট, হাউস রুলস সেট করা আর সিজন শুরু করা। সিজনে অন্তত ২টা ক্লাব লাগে, আর সিজন কখনো নিজে থেকে শুরু হয় না। [Getting started](../05-progression/getting-started-checklist.md)-এর **Run your league** ধাপগুলো পথ দেখাবে। মালিক আর অ্যাডমিনরা [Golden League Pass](../06-reference/golden-league-pass.md)-ও চাইতে পারেন।
 
 ## একবারে একটাই লিগ
 
@@ -74,7 +74,7 @@ last_updated: 2026-12-21
 যে নতুন ম্যানেজার কখনো কোনো লিগে ছিলেন না, তিনি Explore Leagues-এর নিচে একটা **Not sure?** বার দেখতে পারেন: "We'll get you into a league and playing right away."। **Choose for me** ট্যাপ করলে গেম শেখার জন্য আপনার একটা প্রথম লিগ তৈরি হয়ে যায়।
 
 - চারটা ক্লাবের ছোট লিগ: আপনার একটা আর অন্য তিনটা। অন্য তিনটা ক্লাব কম্পিউটার চালায়, আর সব ক্লাব একই ব্যালান্স নিয়ে শুরু করে।
-- টিম বানানোর পর আটটা **Getting started** ধাপ পরপর করবেন (দেখুন [নতুন প্লেয়ারের গাইড (ইংরেজি)](../../en/00-start-here/new-player-guide.md))। ম্যাচগুলো নিজেই খেলবেন।
+- টিম বানানোর পর আটটা **Getting started** ধাপ পরপর করবেন (দেখুন [নতুন প্লেয়ারের গাইড (ইংরেজি)](new-player-guide.md))। ম্যাচগুলো নিজেই খেলবেন।
 - শেখার সময় Quick Match খোলা থাকে। Championship শুরু হলে বন্ধ হয়ে যায়।
 - Championship শুরু হয় তখনই যখন আপনি শুরু করবেন, শেষ ধাপে। কোনো ডেডলাইন নেই।
 - কিছু মোড আর ফিচার প্রথম লিগে নেই, যেমন Friendly, Series & Cups, Global Cup আর Trade Centre।
@@ -84,4 +84,4 @@ last_updated: 2026-12-21
 
 ## আরও দেখুন
 
-[অ্যাকাউন্ট আর সাইন-ইন](account-and-sign-in.md) · [Getting started চেকলিস্ট](../05-progression/getting-started-checklist.md) · [স্কোয়াড আর লিগের নিয়ম (ইংরেজি)](../../en/01-team/squad-and-league-rules.md) · [প্রথমবার খোলার স্ক্রিন (ইংরেজি)](../../en/07-screens/first-launch-and-team-creation.md)
+[অ্যাকাউন্ট আর সাইন-ইন](account-and-sign-in.md) · [Getting started চেকলিস্ট](../05-progression/getting-started-checklist.md) · [স্কোয়াড আর লিগের নিয়ম (ইংরেজি)](../01-team/squad-and-league-rules.md) · [প্রথমবার খোলার স্ক্রিন (ইংরেজি)](../07-screens/first-launch-and-team-creation.md)

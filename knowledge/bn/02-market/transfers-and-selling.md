@@ -65,4 +65,4 @@ last_updated: 2026-12-21
 - [Trade Centre](trade-centre.md)
 - [Signing Market](signing-market.md)
 - [কোটা রিলিজ](quota-release.md)
-- [Market screens](../../en/07-screens/market-screens.md)
+- [Market screens](../07-screens/market-screens.md)

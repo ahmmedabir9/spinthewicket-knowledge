@@ -17,8 +17,8 @@ last_updated: 2026-12-21
 গেমের দিন বদলায় **০০:০০ UTC**-তে (বাংলাদেশে সকাল ৬টা)। ডেইলি রিসেটে:
 
 - ডেডলাইন পেরোনো ফিক্সচার অটো-প্লে হয় (নিচে দেখুন)
-- এক দিন ধরে কেউ ছোঁয়নি এমন ফ্রেন্ডলি ডিলিট হয় ([Friendly](../../en/03-matches/friendly.md))
-- যে লিগের মিড-সিজনের সময় শেষ, সেটা ফিনালেতে যায় ([Tournaments and seasons](../../en/05-progression/tournaments-and-seasons.md))
+- এক দিন ধরে কেউ ছোঁয়নি এমন ফ্রেন্ডলি ডিলিট হয় ([Friendly](friendly.md))
+- যে লিগের মিড-সিজনের সময় শেষ, সেটা ফিনালেতে যায় ([Tournaments and seasons](../05-progression/tournaments-and-seasons.md))
 - Global Cup-এর নতুন ম্যাচ ডে খোলে ([The Global Cup](global-cup.md))
 
 ## ম্যাচের ডেডলাইন
@@ -38,7 +38,7 @@ last_updated: 2026-12-21
 
 ## যে লিগে ডেডলাইনে অটো-প্লে হয় না
 
-- **Relaxed pace।** [Golden League Pass](../../en/06-reference/golden-league-pass.md) থাকা লিগ সিজন শুরুর সময় (**Set the pace** ধাপে) **Relaxed** বাছতে পারে: "Deadlines still show, but nothing is auto-played." ম্যাচ তার ম্যানেজারদের জন্য অপেক্ষা করে। অন্য অপশন **Competitive** হলো সাধারণটা: "Matches have deadlines. One that isn't played in time is auto-played at the daily reset." পেস শুধু দুই সিজনের মাঝখানে বদলানো যায়।
+- **Relaxed pace।** [Golden League Pass](../06-reference/golden-league-pass.md) থাকা লিগ সিজন শুরুর সময় (**Set the pace** ধাপে) **Relaxed** বাছতে পারে: "Deadlines still show, but nothing is auto-played." ম্যাচ তার ম্যানেজারদের জন্য অপেক্ষা করে। অন্য অপশন **Competitive** হলো সাধারণটা: "Matches have deadlines. One that isn't played in time is auto-played at the daily reset." পেস শুধু দুই সিজনের মাঝখানে বদলানো যায়।
 - **প্রথম লিগ।** প্রথম লিগে কোনো ডেডলাইন নেই। নিজের প্রতিটা ফিক্সচার আপনি নিজেই খেলেন, যখন ফিরে আসেন, আর স্কিপ করা যায় না। দেখুন [Getting into a league](../00-start-here/getting-into-a-league.md)।
 - **Global Cup-এর ডেডলাইন সবসময় থাকে**, আপনার লিগ relaxed pace-এ খেললেও।
 
@@ -70,4 +70,4 @@ Auto Play আপনার সাইড আপনার হয়ে খেলে
 
 ## রিলেটেড
 
-[League Match](league-match.md), [Match day screens](../../en/07-screens/match-day-screens.md), [Game modes](game-modes.md), [Match rewards](match-rewards.md)
+[League Match](league-match.md), [Match day screens](../07-screens/match-day-screens.md), [Game modes](game-modes.md), [Match rewards](match-rewards.md)

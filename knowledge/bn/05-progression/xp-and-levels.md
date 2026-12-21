@@ -35,7 +35,7 @@ last_updated: 2026-12-21
 
 লিগের ক্লাবগুলো যে ম্যাচ খেলে (লিগ ম্যাচ, Quick Match আর Global Cup) আর লিগে যে টুর্নামেন্ট শেষ হয়, তা থেকে লিগ XP পায়। আপনি এটা সরাসরি কামান না, সবাই খেলতে থাকলে বাড়ে।
 
-[Golden League Pass](../../en/06-reference/golden-league-pass.md) পাওয়া লিগ **লেভেল ৪০**-এ উঠে যায়।
+[Golden League Pass](../06-reference/golden-league-pass.md) পাওয়া লিগ **লেভেল ৪০**-এ উঠে যায়।
 
 ## লেভেল
 
@@ -62,7 +62,7 @@ last_updated: 2026-12-21
 
 ## লিগ লেভেলে কী হয়
 
-**কোন প্লেয়ার সাইন করা যাবে।** কিছু প্লেয়ারের লেভেল রিকোয়ারমেন্ট আছে, সাইনিং প্যানেলে দেখায় **Level Required: Lvl N** আর প্লেয়ার পেজে **Level Req.**। মার্কেটে শুধু সেই প্লেয়াররা আসে যাদের রিকোয়ারমেন্ট আপনার লিগের লেভেলের সমান বা কম। লিগ লেভেল আপ করলে আরও প্লেয়ার খোলে। তখন প্লেয়ার পুলও বদলায়, যাতে আপনার [পুল কোটা](../../en/02-market/pool-quotas.md) বদলাতে পারে।
+**কোন প্লেয়ার সাইন করা যাবে।** কিছু প্লেয়ারের লেভেল রিকোয়ারমেন্ট আছে, সাইনিং প্যানেলে দেখায় **Level Required: Lvl N** আর প্লেয়ার পেজে **Level Req.**। মার্কেটে শুধু সেই প্লেয়াররা আসে যাদের রিকোয়ারমেন্ট আপনার লিগের লেভেলের সমান বা কম। লিগ লেভেল আপ করলে আরও প্লেয়ার খোলে। তখন প্লেয়ার পুলও বদলায়, যাতে আপনার [পুল কোটা](../02-market/pool-quotas.md) বদলাতে পারে।
 
 **নতুন টিমের শুরুর কয়েন।** লিগে নতুন বানানো টিম পায় **প্রতি লিগ লেভেলে ১M কয়েন**, কমপক্ষে **৫M** আর সর্বোচ্চ **৪০M**। টিম বানানোর শেষ ধাপে **Starting coins** হিসেবে অ্যামাউন্টটা দেখায়। ফার্স্ট লিগের টিম শুরু করে ২০M নিয়ে।
 
@@ -73,20 +73,20 @@ last_updated: 2026-12-21
 | ২০ | 20M |
 | ৪০ বা তার বেশি | 40M |
 
-**স্কোয়াড রুল।** League Settings-এ অ্যাপ **Max legends per XI** খোলে লিগ লেভেল ১০-এ আর **Min home players per XI** খোলে লিগ লেভেল ১৫-এ। দেখুন [Squad and league rules](../../en/01-team/squad-and-league-rules.md)।
+**স্কোয়াড রুল।** League Settings-এ অ্যাপ **Max legends per XI** খোলে লিগ লেভেল ১০-এ আর **Min home players per XI** খোলে লিগ লেভেল ১৫-এ। দেখুন [Squad and league rules](../01-team/squad-and-league-rules.md)।
 
 ## অ্যাচিভমেন্ট
 
-গেমে এখন কোনো অ্যাচিভমেন্ট দেওয়া হয় না। প্লেয়ারের মাইলস্টোন ট্র্যাক হয় **ক্যারিয়ার কার্ড** দিয়ে: দেখুন [Team and player screens](../../en/07-screens/team-and-player-screens.md#player-profile)।
+গেমে এখন কোনো অ্যাচিভমেন্ট দেওয়া হয় না। প্লেয়ারের মাইলস্টোন ট্র্যাক হয় **ক্যারিয়ার কার্ড** দিয়ে: দেখুন [Team and player screens](../07-screens/team-and-player-screens.md#player-profile)।
 
 ## লেভেলের সাথে গুলিয়ে ফেলবেন না
 
-- Playing XI-এর **ELITE**, **PRIME** আর **ORDINARY** আপনার XI-এর রেটিং টায়ার, XP লেভেল না। দেখুন [Player roles and ratings](../../en/01-team/player-roles-and-ratings.md)।
+- Playing XI-এর **ELITE**, **PRIME** আর **ORDINARY** আপনার XI-এর রেটিং টায়ার, XP লেভেল না। দেখুন [Player roles and ratings](../01-team/player-roles-and-ratings.md)।
 - প্লেয়ারের **ট্রেনিং লেভেল** (L1 থেকে L20) XP থেকে আলাদা। দেখুন [ট্রেনিং](training.md)।
 - Quick Match র‍্যাঙ্ক আলাদা একটা ল্যাডার। দেখুন [Quick Match](../03-matches/quick-match.md)।
 
 ## আরও দেখুন
 
-- [Match rewards](../../en/03-matches/match-rewards.md)
-- [Tournaments and seasons](../../en/05-progression/tournaments-and-seasons.md)
+- [Match rewards](../03-matches/match-rewards.md)
+- [Tournaments and seasons](tournaments-and-seasons.md)
 - [ট্রেনিং](training.md)

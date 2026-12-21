@@ -4,7 +4,12 @@ Record every change to the knowledge base here, newest first. When the game itse
 
 ## Unreleased
 
-### December 2026 refresh (game state of 21 Dec 2026, including the arena update: training to L20 and Golden League market switches)
+### Bangla for every page
+
+- Every English page now has a Bangla version. New Bangla pages: what is Spin The Wicket, how the game works, new player guide, player roles and ratings, squad and league rules, pool quotas, friendly matches, Challenge lobby and profile, match formats and scoring, tournaments and seasons, app navigation, FAQ, glossary, Golden League Pass, not yet documented, sharing, and all seven `07-screens` pages.
+- Bangla pages that linked to English pages now link to their Bangla versions.
+
+### December 2026 refresh (game state of 21 Dec 2026, including the latest update: training to L20 and Golden League market switches)
 
 - **Tooling:** `scripts/sync-guides.js` works again. The app's guide file now imports numbers from other files, so the script bundles it with the web app's esbuild. It also writes title, summary or keyword changes from `guide-meta.json` even when a guide's text is unchanged.
 - **In-app guides re-synced** (English and Bangla) after the app's own copy was corrected first: Quick Match (monthly seasons, energy, stars, ladder), League Match (Ready steps, Skip, Defensive/Balanced/Aggressive, Auto Play takeover, Match chat), Playing XI, Match Preparation, Signing Market, Stadiums and Pitches. **New:** Auction Draw, Trade Centre, Challenge.

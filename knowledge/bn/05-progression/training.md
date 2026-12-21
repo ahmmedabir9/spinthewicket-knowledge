@@ -39,7 +39,7 @@ Training Lab-এর ওপরে দেখায় **Tokens**, **Slots** (য�
 | ১০ | ১,০০০ | ২,০০০ | 5h |
 | ২০ | ২,০০০ | ৪,০০০ | 10h |
 
-- টোকেন আসে আপনার টিম থেকে। পারফরম্যান্স পয়েন্ট আসে **ওই প্লেয়ারের** কাছ থেকে। প্লেয়াররা ম্যাচ খেলে এগুলো কামায় ([পয়েন্ট কীভাবে আসে](../../en/03-matches/match-formats-and-scoring.md))।
+- টোকেন আসে আপনার টিম থেকে। পারফরম্যান্স পয়েন্ট আসে **ওই প্লেয়ারের** কাছ থেকে। প্লেয়াররা ম্যাচ খেলে এগুলো কামায় ([পয়েন্ট কীভাবে আসে](../03-matches/match-formats-and-scoring.md))।
 - **একবারে কয়েক লেভেল** ট্রেনিং করানো যায়। খরচ আর সময় যোগ হয়। যেমন লেভেল ০ থেকে ৩-এ যেতে লাগে ৬০০ টোকেন, ১,২০০ পয়েন্ট আর ৩ ঘণ্টা।
 - **Choose a level**-এ প্রতিটা অপশনে তার **Tokens**, **Points** আর **Time** দেখায়। যেটা কম আছে সেটা লাল দেখায়।
 
@@ -107,7 +107,7 @@ Quick Match আর ফ্রেন্ডলিতে ট্রেনিং ক�
 
 ## ট্রেনিং টোকেন কোথা থেকে আসে
 
-ম্যাচের রেজাল্ট, Quick Match র‍্যাঙ্ক-আপ আর টিম লেভেল-আপ থেকে টিম টোকেন পায়। দেখুন [Match rewards](../../en/03-matches/match-rewards.md), [Quick Match](../03-matches/quick-match.md) আর [XP আর লেভেল](xp-and-levels.md)। নরমাল লিগে নতুন টিম শূন্য টোকেন নিয়ে শুরু করে।
+ম্যাচের রেজাল্ট, Quick Match র‍্যাঙ্ক-আপ আর টিম লেভেল-আপ থেকে টিম টোকেন পায়। দেখুন [Match rewards](../03-matches/match-rewards.md), [Quick Match](../03-matches/quick-match.md) আর [XP আর লেভেল](xp-and-levels.md)। নরমাল লিগে নতুন টিম শূন্য টোকেন নিয়ে শুরু করে।
 
 ## ফার্স্ট লিগে ট্রেনিং
 
@@ -126,6 +126,6 @@ Quick Match আর ফ্রেন্ডলিতে ট্রেনিং ক�
 
 ## আরও দেখুন
 
-- [Training Lab স্ক্রিন](../../en/07-screens/team-and-player-screens.md#training-lab)
-- [Player roles and ratings](../../en/01-team/player-roles-and-ratings.md)
+- [Training Lab স্ক্রিন](../07-screens/team-and-player-screens.md#training-lab)
+- [Player roles and ratings](../01-team/player-roles-and-ratings.md)
 - [XP আর লেভেল](xp-and-levels.md)

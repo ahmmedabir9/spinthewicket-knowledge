@@ -51,7 +51,7 @@ last_updated: 2026-12-21
 - "Create your team first."
 - "The league is full."
 - "This season's clubs are set. You're in from the next one."
-- "Release 2 players first." (আপনার একটা [কোটা রিলিজ (ইংরেজি)](../../en/02-market/quota-release.md) বাকি)
+- "Release 2 players first." (আপনার একটা [কোটা রিলিজ (ইংরেজি)](../02-market/quota-release.md) বাকি)
 - "The market reopens after the finale." বা "The market opens again as soon as your live match ends."
 - "Play matches to make players eligible." (ট্রেনিংয়ের জন্য)
 - "The season hasn't started yet." বা "Waiting for a series to be scheduled."
@@ -93,4 +93,4 @@ last_updated: 2026-12-21
 
 ## আরও দেখুন
 
-[লিগে ঢোকা](../00-start-here/getting-into-a-league.md) · [টুর্নামেন্ট আর সিজন (ইংরেজি)](../../en/05-progression/tournaments-and-seasons.md) · [ট্রেনিং (ইংরেজি)](../../en/05-progression/training.md)
+[লিগে ঢোকা](../00-start-here/getting-into-a-league.md) · [টুর্নামেন্ট আর সিজন (ইংরেজি)](tournaments-and-seasons.md) · [ট্রেনিং (ইংরেজি)](training.md)
